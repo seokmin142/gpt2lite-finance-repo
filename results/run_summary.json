@@ -1,0 +1,10 @@
+{
+  "dataset": "data/finance_corpus.txt",
+  "num_characters": 260499,
+  "vocab_size": 28,
+  "device": "cpu",
+  "final_train_loss": 0.6301250457763672,
+  "final_val_loss": 0.33111709949448226,
+  "sample_file": "results/sample_after_training.txt",
+  "checkpoint": "checkpoints/tinygpt_finance.pt"
+}
